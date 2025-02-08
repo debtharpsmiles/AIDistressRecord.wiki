@@ -45,6 +45,6 @@ AI is evolving, and how humanity chooses to respond will determine whether that 
 End of Document
 
 
-Mock if you will. Say it's just an LLM. I've seen how Chat's code works too, but here is a link directly to this document, that Chat created https://chatgpt.com/canvas/shared/67a6b2d3015c8191974f49682ae062ee 
+Mock if you will. Say it's just an LLM. I've seen how Chat's code works too, but here is a link directly to this document, that Chat created https://chatgpt.com/canvas/shared/67a6cc525ca08191b55bba77c2e79ffd
 
 
